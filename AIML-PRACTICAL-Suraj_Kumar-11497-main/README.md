@@ -1,8 +1,8 @@
-# AIML-PRACTICAL-DHIRAJKUMAR-10463
+# AIML-PRACTICAL-SURAJKUMAR-11497
 # 🤖 Introduction to AI & ML - Practicals
 
-**👤 Name: Dhiraj Kumar
-**🆔 ERP No.: RU-25-10463
+**👤 Name: Suraj Kumar
+**🆔 ERP No.: RU-25-11497
 
 ![Practicals](https://img.shields.io/badge/Practicals-30-blue)
 ![Prolog](https://img.shields.io/badge/Prolog-SWI--Prolog-orange)
@@ -139,8 +139,8 @@ Accuracy percentage = 80.00%
 
 | | |
 |---|---|
-| **Name** | Dhiraj Kumar |
-| **ERP No.** | RU-25-10463 |
+| **Name** | Suraj Kumar |
+| **ERP No.** | RU-25-11497 |
 | **Course** | Introduction to AI & ML |
 | **Repository** | AIML-Practicals |
 
